@@ -1,0 +1,817 @@
+/* =========================================
+   RESET GLOBAL
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   BODY
+========================================= */
+
+body {
+
+    font-family: 'Roboto', sans-serif;
+
+    background-color: #f4f6f8;
+
+    color: #1f2933;
+
+    line-height: 1.6;
+
+}
+
+
+/* =========================================
+   CONTAINER
+========================================= */
+
+.container {
+
+    width: 90%;
+
+    max-width: 1200px;
+
+    margin: auto;
+
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.topo-site {
+
+    background-color: #1f2933;
+
+    color: white;
+
+    padding: 40px 20px;
+
+    text-align: center;
+
+}
+
+.topo-site h1 {
+
+    font-size: 2.5rem;
+
+    margin-bottom: 10px;
+
+}
+
+.topo-site span {
+
+    color: #3b82f6;
+
+}
+
+.topo-site p {
+
+    color: #cbd5e0;
+
+    font-size: 1.1rem;
+
+}
+
+
+/* =========================================
+   MENU
+========================================= */
+
+.menu-principal {
+
+    background-color: #334e68;
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 1000;
+
+}
+
+.menu-principal ul {
+
+    list-style: none;
+
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+}
+
+.menu-principal li {
+
+    margin: 0;
+
+}
+
+.menu-principal a {
+
+    display: block;
+
+    padding: 18px 22px;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-weight: 500;
+
+    transition: 0.3s;
+
+}
+
+.menu-principal a:hover {
+
+    background-color: #486581;
+
+}
+
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.hero {
+
+    background-color: white;
+
+    padding: 60px 0;
+
+}
+
+.hero-conteudo {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 40px;
+
+    align-items: center;
+
+}
+
+.hero-texto h2 {
+
+    font-size: 2.2rem;
+
+    margin-bottom: 20px;
+
+    color: #102a43;
+
+}
+
+.hero-texto p {
+
+    margin-bottom: 25px;
+
+    font-size: 1.1rem;
+
+    color: #52606d;
+
+}
+
+.hero-imagem img {
+
+    width: 100%;
+
+    border-radius: 10px;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+
+/* =========================================
+   BOTÕES
+========================================= */
+
+.botao-principal,
+button {
+
+    background-color: #2563eb;
+
+    color: white;
+
+    border: none;
+
+    padding: 12px 24px;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    text-decoration: none;
+
+    font-size: 1rem;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+
+}
+
+.botao-principal:hover,
+button:hover {
+
+    background-color: #1e40af;
+
+}
+
+
+/* =========================================
+   SECÇÕES
+========================================= */
+
+.secao {
+
+    margin: 50px 0;
+
+}
+
+.titulo-secao {
+
+    margin-bottom: 25px;
+
+}
+
+.titulo-secao h2 {
+
+    font-size: 2rem;
+
+    border-left: 6px solid #2563eb;
+
+    padding-left: 15px;
+
+    color: #102a43;
+
+}
+
+
+/* =========================================
+   CARTÕES
+========================================= */
+
+.cartao {
+
+    background-color: white;
+
+    padding: 30px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+
+}
+
+.cartao p {
+
+    margin-bottom: 15px;
+
+}
+
+
+/* =========================================
+   GRELHA SERVIÇOS
+========================================= */
+
+.grelha-servicos {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+
+    gap: 25px;
+
+}
+
+.card-servico {
+
+    background-color: white;
+
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+
+    transition: transform 0.3s;
+
+}
+
+.card-servico:hover {
+
+    transform: translateY(-5px);
+
+}
+
+.card-servico img {
+
+    width: 100%;
+
+    height: 220px;
+
+    object-fit: cover;
+
+}
+
+.card-servico h3 {
+
+    padding: 20px 20px 10px;
+
+    color: #102a43;
+
+}
+
+.card-servico p {
+
+    padding: 0 20px 20px;
+
+    color: #52606d;
+
+}
+
+
+/* =========================================
+   VANTAGENS
+========================================= */
+
+.vantagens {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+    gap: 20px;
+
+}
+
+.item-vantagem {
+
+    background-color: white;
+
+    padding: 25px;
+
+    border-radius: 10px;
+
+    text-align: center;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+
+}
+
+.item-vantagem h3 {
+
+    margin-bottom: 10px;
+
+    color: #2563eb;
+
+}
+
+
+/* =========================================
+   FORMULÁRIOS
+========================================= */
+
+form {
+
+    margin-top: 20px;
+
+}
+
+form div {
+
+    margin-bottom: 20px;
+
+}
+
+label {
+
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-weight: bold;
+
+    color: #334e68;
+
+}
+
+input,
+select,
+textarea {
+
+    width: 100%;
+
+    padding: 12px;
+
+    border: 1px solid #cbd5e0;
+
+    border-radius: 6px;
+
+    font-size: 1rem;
+
+    transition: border 0.3s;
+
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+
+    outline: none;
+
+    border-color: #2563eb;
+
+}
+
+
+/* =========================================
+   FILTROS
+========================================= */
+
+.filtros {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-bottom: 25px;
+
+}
+
+.filtros button {
+
+    background-color: #334e68;
+
+}
+
+.filtros button:hover {
+
+    background-color: #243b53;
+
+}
+
+
+/* =========================================
+   LISTA DINÂMICA DE PEDIDOS
+========================================= */
+
+.lista-pedidos {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+
+    gap: 20px;
+
+}
+
+.card-pedido {
+
+    background-color: white;
+
+    padding: 25px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+
+    border-top: 5px solid #2563eb;
+
+}
+
+.card-pedido h3 {
+
+    margin-bottom: 15px;
+
+    color: #102a43;
+
+}
+
+.card-pedido p {
+
+    margin-bottom: 10px;
+
+}
+
+.card-pedido button {
+
+    margin-top: 15px;
+
+    background-color: #dc2626;
+
+}
+
+.card-pedido button:hover {
+
+    background-color: #991b1b;
+
+}
+
+
+/* =========================================
+   MENSAGENS FEEDBACK
+========================================= */
+
+#mensagem {
+
+    margin-top: 20px;
+
+    padding: 15px;
+
+    border-radius: 6px;
+
+    font-weight: bold;
+
+}
+
+.mensagem-sucesso {
+
+    background-color: #d1fae5;
+
+    color: #065f46;
+
+    border: 1px solid #10b981;
+
+}
+
+.mensagem-erro {
+
+    background-color: #fee2e2;
+
+    color: #991b1b;
+
+    border: 1px solid #ef4444;
+
+}
+
+
+/* =========================================
+   ESTADO VAZIO
+========================================= */
+
+.estado-vazio {
+
+    background-color: white;
+
+    padding: 25px;
+
+    border-radius: 10px;
+
+    text-align: center;
+
+    color: #64748b;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+
+}
+
+
+/* =========================================
+   CONTACTOS
+========================================= */
+
+address {
+
+    font-style: normal;
+
+    line-height: 2;
+
+}
+
+address a {
+
+    color: #2563eb;
+
+    text-decoration: none;
+
+}
+
+address a:hover {
+
+    text-decoration: underline;
+
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.rodape {
+
+    background-color: #1f2933;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 25px 20px;
+
+    margin-top: 60px;
+
+}
+
+
+/* =========================================
+   CONTADOR PEDIDOS
+========================================= */
+
+.contador-pedidos {
+
+    background-color: #2563eb;
+
+    color: white;
+
+    padding: 15px;
+
+    border-radius: 8px;
+
+    margin-bottom: 20px;
+
+    font-size: 1.1rem;
+
+    font-weight: bold;
+
+}
+
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+@media(max-width: 900px) {
+
+    .hero-conteudo {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
+
+
+@media(max-width: 768px) {
+
+    .menu-principal ul {
+
+        flex-direction: column;
+
+    }
+
+    .menu-principal a {
+
+        text-align: center;
+
+        border-top: 1px solid rgba(255,255,255,0.1);
+
+    }
+
+    .hero-texto h2 {
+
+        font-size: 1.8rem;
+
+    }
+
+    .titulo-secao h2 {
+
+        font-size: 1.6rem;
+
+    }
+
+}
+
+
+@media(max-width: 500px) {
+
+    .topo-site h1 {
+
+        font-size: 2rem;
+
+    }
+
+    .hero {
+
+        padding: 40px 0;
+
+    }
+
+    .cartao,
+    .card-servico,
+    .card-pedido {
+
+        padding: 20px;
+
+    }
+
+}
+
+/* =========================================
+   ANIMAÇÕES
+========================================= */
+
+@keyframes fadeUp {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(30px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+
+/* Aplicar animação */
+
+.secao,
+.card-servico,
+.card-pedido,
+.item-vantagem {
+
+    animation: fadeUp 0.8s ease;
+
+}
+
+/* =========================================
+   MENU HOVER PREMIUM
+========================================= */
+
+.menu-principal a {
+
+    position: relative;
+
+}
+
+
+/* Linha animada */
+
+.menu-principal a::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 0;
+
+    height: 3px;
+
+    background-color: #3b82f6;
+
+    left: 0;
+
+    bottom: 0;
+
+    transition: width 0.3s;
+
+}
+
+.menu-principal a:hover::after {
+
+    width: 100%;
+
+}
+
+/* =========================================
+   CONTADOR
+========================================= */
+
+.contador-pedidos {
+
+    background-color: #2563eb;
+
+    color: white;
+
+    padding: 15px;
+
+    border-radius: 8px;
+
+    margin-bottom: 20px;
+
+    font-size: 1.1rem;
+
+    font-weight: bold;
+
+}

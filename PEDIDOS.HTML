@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pedidos | Murteira & Reis</title>
+
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+     <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="topo-site">
+
+    <div class="container">
+
+        <h1>Pedidos de Contacto</h1>
+
+        <p>
+            Registe o seu pedido de orçamento ou contacto
+        </p>
+
+    </div>
+
+</header>
+
+<nav class="menu-principal">
+
+    <div class="container">
+
+        <ul>
+
+            <li><a href="index.html">Início</a></li>
+
+            <li><a href="servicos.html">Serviços</a></li>
+
+            <li><a href="pedidos.html">Pedidos</a></li>
+             
+            <li><a href="galeria.html">Galeria</a></li>
+
+        </ul>
+
+    </div>
+
+</nav>
+
+<main>
+
+    <div class="container">
+
+        <!-- FORMULÁRIO -->
+        <section class="secao">
+
+            <div class="titulo-secao">
+
+                <h2>Registo de Pedido</h2>
+
+            </div>
+
+            <article class="cartao">
+
+                <form id="formPedido">
+
+                    <div>
+                        <label for="nome">
+                            Nome do Cliente:
+                        </label>
+
+                        <input
+                            type="text"
+                            id="nome"
+                            required
+                        >
+                    </div>
+
+                    <div>
+                        <label for="telefone">
+                            Contacto Telefónico:
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="telefone"
+                            required
+                            placeholder="912345678"
+                        >
+                    </div>
+
+                    <div>
+                        <label for="email">
+                            Contacto Email:
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="cliente@email.com"
+                        >
+                    </div>
+
+                    <div>
+                        <label for="categoria">
+                            Interesse:
+                        </label>
+
+                        <select id="categoria">
+
+                    <div>
+                        <label for="modelo">
+                            Modelo Selecionado:
+                        </label>
+
+                        <input
+                            type="text"
+                            id="modelo"
+                            readonly
+                        >
+                    </div>
+
+                            <option value="Gradeamento">
+                                Gradeamento
+                            </option>
+
+                            <option value="Portão">
+                                Portão
+                            </option>
+
+                            <option value="Outras Peças">
+                                Outras Peças
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <div>
+                        <label for="descricao">
+                            Descrição:
+                        </label>
+
+                        <textarea
+                            id="descricao"
+                            rows="5"
+                        ></textarea>
+                    </div>
+
+                    <button type="submit">
+                        Registar Pedido
+                    </button>
+
+                </form>
+
+                <div id="mensagem"></div>
+
+            </article>
+
+        </section>
+
+       <!-- LISTA DINÂMICA -->
+<section class="secao">
+
+    <div class="titulo-secao">
+
+        <h2>Pedidos Registados</h2>
+
+    </div>
+
+    <!-- CONTADOR -->
+    <div class="contador-pedidos">
+
+        Total de pedidos:
+        <span id="totalPedidos">0</span>
+
+    </div>
+
+            <!-- FILTROS -->
+            <div class="filtros">
+
+                <button onclick="filtrarPedidos('Todos')">
+                    Todos
+                </button>
+
+                <button onclick="filtrarPedidos('Gradeamento')">
+                    Gradeamentos
+                </button>
+
+                <button onclick="filtrarPedidos('Portão')">
+                    Portões
+                </button>
+
+                <button onclick="filtrarPedidos('Outras Peças')">
+                    Outras Peças
+                </button>
+
+            </div>
+
+            <!-- LISTA -->
+            <div id="listaPedidos" class="lista-pedidos">
+
+            </div>
+
+        </section>
+
+    </div>
+
+</main>
+
+<footer class="rodape">
+
+    <div class="container">
+
+        <p>
+            &copy; 2026 Murteira & Reis Lda
+        </p>
+
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
